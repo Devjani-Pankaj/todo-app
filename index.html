@@ -11,8 +11,17 @@
 <div class="container">
     <h1>Todo List</h1>
 
-    <div class="input-area">
-        <input type="text" id="taskInput" placeholder="Enter task">
+    <button id="openModal">+ Add Task</button>
+
+<ul id="taskList"></ul>
+
+<div id="taskModal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal">&times;</span>
+
+        <h2>Add Task</h2>
+
+        <input type="text" id="taskInput" placeholder="Task name">
 
         <select id="priority">
             <option value="High">🔴 High</option>
@@ -20,10 +29,8 @@
             <option value="Low">🟢 Low</option>
         </select>
 
-        <button onclick="addTask()">Add</button>
+        <button onclick="addTask()">Save Task</button>
     </div>
-
-    <ul id="taskList"></ul>
 </div>
 
 <script src="script.js"></script>

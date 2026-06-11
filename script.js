@@ -1,3 +1,20 @@
+const modal = document.getElementById("taskModal");
+const openModal = document.getElementById("openModal");
+const closeModal = document.getElementById("closeModal");
+
+openModal.onclick = () => {
+    modal.style.display = "block";
+};
+
+closeModal.onclick = () => {
+    modal.style.display = "none";
+};
+
+window.onclick = (e) => {
+    if(e.target == modal){
+        modal.style.display = "none";
+    }
+};
 const taskInput = document.getElementById("taskInput");
 const priority = document.getElementById("priority");
 const taskList = document.getElementById("taskList");
@@ -57,4 +74,9 @@ function addTask(){
     taskList.appendChild(li);
 
     taskInput.value="";
+    modal.style.display = "none";
 }
+taskInput.value = "";
+priority.selectedIndex = 0;
+
+modal.style.display = "none";
